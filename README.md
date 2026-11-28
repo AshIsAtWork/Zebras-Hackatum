@@ -91,20 +91,29 @@ More detail:
 
 Requirements: **Node 26** (tested with 26.13), npm, `curl`, and internet access for the first data download and for live sources.
 
+From the cloned repository:
+
 ```sh
-cd zebra
 npm ci
 bash scripts/fetch-demo-data.sh        # downloads HPO + Orphadata to data/raw, then runs sync:knowledge
 ```
 
 The script keeps files that already exist. To rebuild `data/derived/knowledge/kb.json` after replacing raw files, run `npm run sync:knowledge`. The published-case archive is only for the ranking evaluator: `bash scripts/fetch-demo-data.sh --published-cases`.
 
-**OpenAI key (needed for trainee mode).** Copy `.env.example` to `.env` and set `OPENAI_API_KEY`. Never commit `.env`, never prefix the key with `VITE_`, and never paste it into chats or issues. Optional overrides: `OPENAI_TEXT_MODEL`, `OPENAI_PATIENT_MODEL` (default `gpt-5.4-mini`), `OPENAI_TTS_MODEL`, `OPENAI_STT_MODEL`, `NCBI_API_KEY`. Keep `PORT=8787` for the default Vite proxy; changing it requires updating the proxy target. Without a key, the doctor uses local extraction and trainee interviews return 503.
+**Doctor mode runs without keys.** To enable trainee interviews or optional AI extraction, copy the blank template and edit the copy:
 
 ```sh
-npm run dev:server     # API on http://127.0.0.1:8787 (loads ../.env if present)
-npm run dev:web        # UI on  http://127.0.0.1:5173
+test -e .env || cp .env.example .env
 ```
+
+| Setting | Where to get a key |
+|---|---|
+| `OPENAI_API_KEY` | [OpenAI API keys](https://platform.openai.com/api-keys) — needed for trainee interviews and optional AI extraction. |
+| `NCBI_API_KEY` | [NCBI account settings](https://www.ncbi.nlm.nih.gov/account/settings/) → **API Key Management** — optional for PubMed requests. |
+
+Zebras uses OpenAI for speech, not [ElevenLabs](https://elevenlabs.io/docs/api-reference/authentication); no ElevenLabs or Realtime setting is needed. Keep `PORT=8787` for the default Vite proxy. Never commit `.env` or expose keys in `VITE_` variables.
+
+Run `npm run dev:server` in one terminal and `npm run dev:web` in another, both from the repository folder.
 
 Open `http://127.0.0.1:5173` and sign in. The sign-in page has buttons that fill these in:
 
