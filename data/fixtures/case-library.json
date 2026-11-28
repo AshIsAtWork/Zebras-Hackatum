@@ -1,0 +1,20 @@
+[
+  {
+    "bundle": "gpa-showcase.bundle.json",
+    "summary": "Persistent sinus symptoms with pulmonary and renal findings",
+    "insurer": { "name": "Zebras Demo Health Fund", "memberId": "ZEBRA-DEMO-GPA-001" },
+    "answer": { "diseaseId": "ORPHA:900", "name": "Granulomatosis with polyangiitis" }
+  },
+  {
+    "bundle": "asthma-demo.bundle.json",
+    "summary": "Intermittent wheeze with nocturnal cough and exercise triggers",
+    "insurer": { "name": "Zebras Demo Health Fund", "memberId": "ZEBRA-DEMO-ASTH-001" },
+    "answer": { "diseaseId": "MONDO:0004979", "name": "Asthma" }
+  },
+  {
+    "bundle": "cf-demo.bundle.json",
+    "summary": "Longstanding productive cough, bronchiectasis and malabsorption",
+    "insurer": { "name": "Zebras Demo Health Fund", "memberId": "ZEBRA-DEMO-CF-001" },
+    "answer": { "diseaseId": "ORPHA:586", "name": "Cystic fibrosis" }
+  }
+]

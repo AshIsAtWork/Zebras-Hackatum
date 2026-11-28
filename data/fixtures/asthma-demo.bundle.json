@@ -1,0 +1,74 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    { "resource": {
+      "resourceType": "Patient", "id": "asthma-demo-001", "name": [{ "text": "Lena Hartwig" }],
+      "gender": "female", "birthDate": "1992-06-08",
+      "extension": [{ "url": "https://zebra.example/fhir/StructureDefinition/age-years", "valueInteger": 33 }]
+    } },
+    { "resource": {
+      "resourceType": "Condition", "id": "asthma-rhinitis", "subject": { "reference": "Patient/asthma-demo-001" },
+      "code": { "text": "Seasonal allergic rhinitis" }, "onsetDateTime": "2018"
+    } },
+    { "resource": {
+      "resourceType": "Condition", "id": "asthma-eczema", "subject": { "reference": "Patient/asthma-demo-001" },
+      "code": { "text": "Mild atopic dermatitis" }, "onsetDateTime": "2012"
+    } },
+    { "resource": {
+      "resourceType": "Observation", "id": "asthma-wheeze", "status": "final", "subject": { "reference": "Patient/asthma-demo-001" },
+      "code": { "coding": [{ "system": "http://purl.obolibrary.org/obo/hp.owl", "code": "HP:0030828", "display": "Wheezing" }] },
+      "extension": [{ "url": "https://zebra.example/fhir/StructureDefinition/evidence-source", "valueCode": "clinician_observed" }],
+      "valueBoolean": true, "effectiveDateTime": "2026-03-12"
+    } },
+    { "resource": {
+      "resourceType": "Observation", "id": "asthma-cough", "status": "final", "subject": { "reference": "Patient/asthma-demo-001" },
+      "code": { "coding": [{ "system": "http://purl.obolibrary.org/obo/hp.owl", "code": "HP:0012735", "display": "Cough" }] },
+      "extension": [{ "url": "https://zebra.example/fhir/StructureDefinition/evidence-source", "valueCode": "patient_reported" }],
+      "valueBoolean": true, "effectiveDateTime": "2026-03-12", "interpretation": [{ "text": "Worse at night" }]
+    } },
+    { "resource": {
+      "resourceType": "Observation", "id": "asthma-breath", "status": "final", "subject": { "reference": "Patient/asthma-demo-001" },
+      "code": { "coding": [{ "system": "http://purl.obolibrary.org/obo/hp.owl", "code": "HP:0002094", "display": "Dyspnea" }] },
+      "extension": [{ "url": "https://zebra.example/fhir/StructureDefinition/evidence-source", "valueCode": "patient_reported" }],
+      "valueBoolean": true, "effectiveDateTime": "2026-03-12", "interpretation": [{ "text": "Triggered by running and cold air" }]
+    } },
+    { "resource": {
+      "resourceType": "Observation", "id": "asthma-tightness", "status": "final", "subject": { "reference": "Patient/asthma-demo-001" },
+      "code": { "coding": [{ "system": "http://purl.obolibrary.org/obo/hp.owl", "code": "HP:0031352", "display": "Chest tightness" }] },
+      "extension": [{ "url": "https://zebra.example/fhir/StructureDefinition/evidence-source", "valueCode": "patient_reported" }],
+      "valueBoolean": true, "effectiveDateTime": "2026-03-12"
+    } },
+    { "resource": {
+      "resourceType": "Observation", "id": "asthma-fever", "status": "final", "subject": { "reference": "Patient/asthma-demo-001" },
+      "code": { "coding": [{ "system": "http://purl.obolibrary.org/obo/hp.owl", "code": "HP:0001945", "display": "Fever" }] },
+      "extension": [{ "url": "https://zebra.example/fhir/StructureDefinition/evidence-source", "valueCode": "patient_reported" }],
+      "valueBoolean": false, "effectiveDateTime": "2026-03-12"
+    } },
+    { "resource": {
+      "resourceType": "Observation", "id": "asthma-eosinophils", "status": "final", "subject": { "reference": "Patient/asthma-demo-001" },
+      "category": [{ "coding": [{ "code": "laboratory" }] }], "code": { "text": "Absolute eosinophil count" },
+      "valueQuantity": { "value": 0.39, "unit": "10^9/L" }, "effectiveDateTime": "2026-03-12"
+    } },
+    { "resource": {
+      "resourceType": "DiagnosticReport", "id": "asthma-spirometry", "status": "final", "subject": { "reference": "Patient/asthma-demo-001" },
+      "category": [{ "coding": [{ "code": "LAB" }] }], "code": { "text": "Spirometry with bronchodilator testing" },
+      "effectiveDateTime": "2026-03-12",
+      "conclusion": "Pre-bronchodilator FEV1 2.25 L; FEV1/FVC 0.68. Post-bronchodilator FEV1 2.63 L (+380 mL, +17%)."
+    } },
+    { "resource": {
+      "resourceType": "DiagnosticReport", "id": "asthma-xray", "status": "final", "subject": { "reference": "Patient/asthma-demo-001" },
+      "category": [{ "coding": [{ "code": "RAD" }] }], "code": { "text": "Chest radiograph" }, "effectiveDateTime": "2026-03-12",
+      "conclusion": "Clear lungs without focal consolidation or pleural effusion."
+    } },
+    { "resource": {
+      "resourceType": "MedicationStatement", "id": "asthma-cetirizine", "status": "active", "subject": { "reference": "Patient/asthma-demo-001" },
+      "medicationCodeableConcept": { "text": "Cetirizine as needed for seasonal rhinitis" }
+    } },
+    { "resource": {
+      "resourceType": "DocumentReference", "id": "asthma-note", "status": "current", "subject": { "reference": "Patient/asthma-demo-001" },
+      "description": "Synthetic outpatient chart: 33-year-old nonsmoker with six weeks of episodic wheeze, dry cough at night and chest tightness on cold-weather runs. Feels well between episodes. Has springtime rhinitis and childhood eczema. No fever. Expiratory wheeze on today's examination; oxygen saturation 98% on room air.",
+      "content": [{ "attachment": { "contentType": "text/plain", "title": "Synthetic clinical narrative" } }]
+    } }
+  ]
+}

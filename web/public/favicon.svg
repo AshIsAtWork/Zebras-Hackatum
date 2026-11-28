@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="96" fill="#ffffff"/>
+  <defs>
+    <clipPath id="head">
+      <path d="M232 64 L262 118 C300 132 330 160 352 196 L428 292 C440 308 438 332 420 342 L396 352 C380 358 362 352 350 342 L318 318 C306 336 300 360 304 384 L318 452 L156 452 C150 380 154 300 176 232 C186 196 198 162 214 132 Z"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#head)">
+    <rect width="512" height="512" fill="#1B1F23"/>
+    <!-- zebra stripes sweeping across the neck and mane -->
+    <g fill="#ffffff">
+      <path d="M120 300 C200 270 260 280 300 330 L300 350 C255 305 200 300 120 330 Z"/>
+      <path d="M110 360 C200 330 270 345 310 400 L312 422 C265 372 200 365 110 392 Z"/>
+      <path d="M140 230 C200 205 245 210 280 245 L282 266 C245 236 200 236 140 260 Z"/>
+      <path d="M150 170 C190 152 225 156 250 178 L255 198 C228 180 192 178 150 196 Z"/>
+    </g>
+  </g>
+  <!-- the eye is a medical cross -->
+  <g transform="translate(300 214)" fill="#0F8A8F">
+    <rect x="-7" y="-20" width="14" height="40" rx="3"/>
+    <rect x="-20" y="-7" width="40" height="14" rx="3"/>
+  </g>
+</svg>

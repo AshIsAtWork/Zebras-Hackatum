@@ -1,0 +1,140 @@
+{
+  "id": "fabry",
+  "title": "Burning pain in hands and feet, since childhood",
+  "difficulty": "hard",
+  "brief": {
+    "reasonForVisit": "Attacks of burning pain in the hands and feet that have been there since childhood are getting more frequent, and last month a bad attack came with a feverish cold and lasted three days. Painkillers barely touch it.",
+    "symptoms": [
+      "Burning pain in hands and feet: since about age nine. A constant low-level tingling or burning in the fingers and toes, plus attacks of severe burning pain (like hands and feet on fire) lasting hours to a few days. Attacks used to come every few months; now about every two to three weeks. As a child, doctors called it 'growing pains'.",
+      "Triggers: heat (hot summer days, hot showers, a warm room), exercise, and fever or colds bring on the attacks. Cooling the hands and feet in cold water helps a little.",
+      "Not sweating, overheating: hardly sweats at all, even during exercise or on hot days; gets red-faced, dizzy and unwell in the heat and has always avoided sport in summer and saunas. Has always assumed this is just how their body is.",
+      "Skin spots: small dark red to purple dots, like tiny blood spots, clustered around the belly button, lower back, buttocks and groin/upper thighs, slowly increasing since the teenage years. They don't hurt or itch and don't fade when pressed. Mildly embarrassed by them; thought they were some kind of mole or broken blood vessels.",
+      "Tummy: recurrent crampy tummy pain and bloating, often soon after eating, with loose stools or diarrhoea several times a week; sometimes feels full quickly. A GP called it irritable bowel (IBS) at about twenty.",
+      "Tiredness: often tired, more so in the last year; needs early nights.",
+      "Ringing in the ears: an occasional high-pitched ringing in both ears for the past year or two, mostly when it's quiet. Hearing otherwise fine.",
+      "Urine: it has looked foamy or bubbly in the toilet for some months. The patient has not paid attention to it and doesn't think of it as a symptom. No blood seen in it."
+    ],
+    "doesNotHave": "No joint swelling or joint pain apart from the burning in hands and feet. No chest pain, no palpitations they know of, no breathlessness. No weakness, no problems with speech or vision. No rash apart from the small spots. No weight loss. No blood in stools. No fevers apart from ordinary colds.",
+    "pastHistory": "'Growing pains' as a child; seen by a children's doctor once, nothing found. Told it was irritable bowel by a GP at about twenty. Otherwise well; no operations or hospital stays. Has never had their kidneys, heart or eyes checked specially.",
+    "medications": "Ibuprofen during pain attacks (helps only a little), sometimes paracetamol as well. Loperamide from the pharmacy on bad diarrhoea days. Nothing taken every day.",
+    "allergies": "No known allergies.",
+    "familyHistory": "On the mother's side: the mother's brother (uncle Karl) had 'kidney problems', needed dialysis from his early forties and died after a stroke at 52. The mother is well apart from 'something with her heart rhythm' that a cardiologist checks, and she sometimes complains of burning feet. The patient's maternal grandfather died young 'of his heart'. Father healthy. No siblings with similar problems that they know of.",
+    "doesNotKnow": "No blood tests, urine tests, heart tests, eye tests or scans have been done for this, so there are no results to know. Nobody has suggested a cause apart from growing pains and IBS. The patient has never heard of any specific disease name for this and does not know medical terms."
+  },
+  "personas": [
+    {
+      "id": "reserved",
+      "style": "Reserved, used to the pain, downplays",
+      "patient": { "name": "Lukas Brandt", "age": 29, "sex": "male", "occupation": "electrician" },
+      "lifeStory": "Lukas Brandt, 29, electrician at a building firm. Lives with his girlfriend Sara, who pushed him to come after watching him sit with his feet in a bucket of cold water during the last attack. Has lived with the pain so long he thinks of it as normal for him. Plays darts, avoided football as a kid because of the heat.",
+      "personality": "Calm, stoic, a bit dry. Has learned to put up with pain and not complain; doesn't want to seem soft. Mildly embarrassed by the skin spots. Opens up if the doctor takes him seriously, especially since nobody ever has about the pain.",
+      "speechStyle": "Short, plain sentences, understated (\"it's a bit much sometimes\", \"you get used to it\"). Everyday words, no medical vocabulary; asks for plain language if the doctor uses jargon. Occasional \"yeah\", \"dunno\", \"I mean\".",
+      "howTheyShare": "Lukas answers what he is asked, briefly, and downplays. On an open question he talks about the burning pain attacks in his hands and feet getting more frequent; with \"tell me more\" or \"anything else?\" he adds one thing at a time, starting with what bothers him most: that heat sets it off, then being tired. He thinks his not sweating is just how he is built, so he mentions it only if asked about sweating, heat or exercise. He does not bring up the skin spots (embarrassed; thinks they're irrelevant) unless asked about skin, rashes or spots. He links the tummy trouble to the IBS he was told about and mentions it only if asked about stomach, bowels or digestion, or if asked about other illnesses. He doesn't notice the foamy urine as a symptom; only when asked about urine does he think about it. He would not think to mention uncle Karl unless asked about family illnesses, then tells it plainly.",
+      "personalDetails": "Sara found him with his feet in a bucket of cold water during the last attack. Summer building sites are the worst for him; he takes breaks in the van with the air-con. He stopped playing football as a kid because he would overheat and his feet burned.",
+      "socialHistory": "Electrician; physically active job, often on hot building sites in summer. Doesn't smoke, never has. A few beers at the weekend. No recreational drugs. Lives with his girlfriend Sara. No recent travel.",
+      "ideas": "Thinks it's probably nerves or circulation, 'just how I'm made'.",
+      "concerns": "That the attacks are getting more frequent and he's had to leave work twice; quietly, whether it's linked to his uncle's illness, though he only admits that if asked gently.",
+      "expectations": "Something that actually helps the pain, and ideally a reason for it.",
+      "reportingStyle": "downplays",
+      "emotions": ["guarded", "dry", "uneasy", "embarrassed", "softening", "confused"],
+      "voice": {
+        "openaiVoice": "echo",
+        "instructions": "You are a 29-year-old electrician. Calm, low-key, slightly flat voice; short answers with small pauses; understated, never dramatic.",
+        "emotionDelivery": {
+          "guarded": "Flat and brief, a short pause before answering.",
+          "dry": "Deadpan, a faint wry smile in the voice.",
+          "uneasy": "Quieter and slower, hesitant.",
+          "embarrassed": "Quiet, a small awkward laugh, slightly mumbled.",
+          "softening": "Warmer and more open, still calm.",
+          "confused": "Puzzled, slow, rising intonation."
+        }
+      }
+    },
+    {
+      "id": "anxious",
+      "style": "Anxious, talkative, frustrated at not being believed",
+      "patient": { "name": "Hannah Vogel", "age": 26, "sex": "female", "occupation": "physiotherapy student" },
+      "lifeStory": "Hannah Vogel, 26, final-year physiotherapy student. Lives in a shared flat. Has felt dismissed by doctors since childhood ('growing pains', 'IBS', 'stress') and arrives half-expecting to be told it's in her head. Close to her mum, who has a heart-rhythm problem.",
+      "personality": "Bright, talkative, anxious and a little defensive after years of not being believed. Over-explains to make sure she is taken seriously, then apologises for going on. Becomes warm and relieved when the doctor listens and takes her seriously; tearful if dismissed.",
+      "speechStyle": "Long, fast sentences joined with 'and' and 'so'; asks questions back (\"does that sound normal to you?\"). Knows some anatomy words from her studies but not diseases or tests; asks what medical terms mean. Fillers like \"um\", \"like\", \"honestly\".",
+      "howTheyShare": "Hannah is forthcoming and talks a lot. On an open question she tells the story of the burning pain since childhood and how nobody took it seriously; with \"tell me more\", \"any other symptoms?\" or \"anything else?\" she readily adds two or three things at a time: that heat, exercise and fevers set it off, that she hardly sweats and overheats, the tummy cramps and diarrhoea she was told were IBS, being tired, the ringing in her ears. She is embarrassed about the little dark red spots around her waist and groin and mentions them only if asked about skin, spots or rashes, or if the doctor has made her feel comfortable. She hasn't connected her urine with anything; only when asked about urine or the toilet does she realise it has been foamy. She tells the family story readily when asked about family, and may bring up uncle Karl herself if asked what worries her.",
+      "personalDetails": "During placements she has had to leave the gym hall because her hands and feet were burning. She keeps a cooling gel pack in her bag. She hides the spots and won't wear a bikini.",
+      "socialHistory": "Physiotherapy student, final year; placements in hospital gyms. Never smoked. Rarely drinks, a glass of wine occasionally. No recreational drugs. Lives in a shared flat. Not sexually active at the moment. No recent travel.",
+      "ideas": "She has wondered about something with her nerves, and half-fears being told it's psychological again.",
+      "concerns": "Not being believed again; and, since her uncle Karl, she worries about her kidneys, though she doesn't know why that would be connected.",
+      "expectations": "To be taken seriously and properly tested, and to find a name for what is wrong.",
+      "reportingStyle": "amplifies",
+      "emotions": ["anxious", "frustrated", "worried", "embarrassed", "relieved", "tearful", "confused"],
+      "voice": {
+        "openaiVoice": "nova",
+        "instructions": "You are a 26-year-old student. Bright, quick, talkative voice; slightly anxious and earnest, speeding up when worried, rising intonation when asking for reassurance.",
+        "emotionDelivery": {
+          "anxious": "Fast and a little breathless, earnest.",
+          "frustrated": "Firmer and faster, a little exasperated but polite.",
+          "worried": "Slower, quieter, a catch in the voice.",
+          "embarrassed": "Quiet, hesitant, an awkward laugh.",
+          "relieved": "Warm, a soft exhale, slower.",
+          "tearful": "Shaky and quiet, pausing mid-sentence.",
+          "confused": "Hesitant, rising intonation."
+        }
+      }
+    }
+  ],
+  "checklist": [
+    { "id": "pc_burning_pain", "label": "Burning pain in hands and feet (acroparaesthesia)", "category": "presenting", "critical": true, "hpoId": "HP:0031006", "askHint": "What brings you in today?" },
+    { "id": "hpi_childhood_onset", "label": "Onset in childhood (~age 9), increasingly frequent attacks", "category": "hpi", "critical": true, "askHint": "When did this first start, and how has it changed?" },
+    { "id": "hpi_pain_crises", "label": "Pain crises lasting hours to days", "category": "hpi", "hpoId": "HP:0032148", "askHint": "What are the attacks like and how long do they last?" },
+    { "id": "hpi_triggers", "label": "Triggered by heat, exercise and fever", "category": "hpi", "critical": true, "askHint": "Does anything bring the pain on or make it worse?" },
+    { "id": "ros_hypohidrosis", "label": "Reduced sweating (hypohidrosis)", "category": "ros", "critical": true, "hpoId": "HP:0000966", "askHint": "How do you cope with heat? Do you sweat normally?", "teaching": "Hypohidrosis with heat-triggered neuropathic pain is a classic early Fabry clue." },
+    { "id": "ros_heat_intolerance", "label": "Heat intolerance", "category": "ros", "hpoId": "HP:0002046", "askHint": "How are you in hot weather or when exercising?" },
+    { "id": "ros_angiokeratoma", "label": "Angiokeratomas (dark red spots, bathing-trunk area)", "category": "ros", "critical": true, "hpoId": "HP:0001014", "askHint": "Have you noticed any spots or marks on your skin?", "teaching": "Angiokeratomas in the bathing-trunk area are a hallmark of Fabry disease; patients rarely mention them unprompted." },
+    { "id": "ros_abdominal_pain", "label": "Recurrent abdominal pain / post-prandial cramps", "category": "ros", "critical": true, "hpoId": "HP:0002027", "askHint": "How is your stomach and digestion?" },
+    { "id": "ros_diarrhoea", "label": "Recurrent diarrhoea", "category": "ros", "hpoId": "HP:0002014", "askHint": "How are your bowels?" },
+    { "id": "ros_fatigue", "label": "Fatigue", "category": "ros", "hpoId": "HP:0012378", "askHint": "How is your energy?" },
+    { "id": "ros_tinnitus", "label": "Tinnitus", "category": "ros", "hpoId": "HP:0000360", "askHint": "Any problems with your ears or hearing?" },
+    { "id": "renal_foamy_urine", "label": "Foamy urine (possible proteinuria)", "category": "ros", "critical": true, "redFlag": true, "hpoId": "HP:0031504", "askHint": "Have you noticed any change in your urine, like froth or colour?", "teaching": "Proteinuria signals Fabry nephropathy; early enzyme replacement or chaperone therapy can slow kidney decline." },
+    { "id": "pmh_growing_pains_ibs", "label": "Previously labelled 'growing pains' and IBS", "category": "pmh", "critical": true, "askHint": "Have you been seen or diagnosed with anything before?", "teaching": "Fabry patients wait years for diagnosis; earlier labels like growing pains, IBS or rheumatic fever are common." },
+    { "id": "med_analgesics", "label": "Ibuprofen/paracetamol for attacks; loperamide", "category": "meds", "askHint": "What do you take for the pain or the tummy?", "teaching": "Regular NSAIDs can worsen renal function in Fabry nephropathy." },
+    { "id": "allergy_none", "label": "No known allergies", "category": "allergies", "negative": true, "askHint": "Any allergies?" },
+    { "id": "fh_maternal_kidney_stroke", "label": "Maternal uncle: dialysis in 40s, stroke at 52", "category": "family", "critical": true, "redFlag": true, "askHint": "Does anything run in the family, like kidney, heart or stroke problems?", "teaching": "X-linked inheritance: affected males through the maternal line; heterozygous women can be symptomatic." },
+    { "id": "fh_mother_heart", "label": "Mother: heart-rhythm problem, burning feet", "category": "family", "askHint": "How is your mother's health?" },
+    { "id": "social_smoking", "label": "Smoking history", "category": "social", "askHint": "Do you smoke?" },
+    { "id": "social_alcohol", "label": "Alcohol intake", "category": "social", "askHint": "How much alcohol do you drink?" },
+    { "id": "social_occupation", "label": "Occupation and impact on work", "category": "social", "askHint": "What do you do for work, and how does this affect it?" },
+    { "id": "ice_ideas", "label": "Patient's ideas", "category": "ice", "askHint": "What do you think might be causing it?" },
+    { "id": "ice_concerns", "label": "Patient's concerns", "category": "ice", "askHint": "Is there anything that worries you about it?" },
+    { "id": "ice_expect", "label": "Patient's expectations", "category": "ice", "askHint": "What were you hoping we could do today?" },
+    { "id": "neg_joint_swelling", "label": "No joint swelling", "category": "ros", "negative": true, "hpoId": "HP:0001386" }
+  ],
+  "diagnosis": {
+    "name": "Fabry disease",
+    "orphaId": "ORPHA:324",
+    "synonyms": ["fabry", "anderson[- ]fabry", "alpha[- ]?gal(actosidase)?[- ]?a? deficiency", "α[- ]?gal(actosidase)?[- ]?a? deficiency", "orpha:?324\\b"],
+    "exclude": []
+  },
+  "idealTests": [
+    { "name": "Alpha-galactosidase A enzyme activity", "patterns": ["galactosidase", "alpha[- ]?gal", "α[- ]?gal", "enzyme (activity|assay|test)", "dried blood spot", "\\bdbs\\b"], "why": "Markedly reduced activity confirms Fabry disease in males; women may have normal activity.", "essential": true },
+    { "name": "GLA gene testing", "patterns": ["\\bgla\\b", "genetic", "gene (test|sequenc|panel)", "sequencing", "mutation"], "why": "Identifies the pathogenic GLA variant; essential in women and for family cascade screening.", "essential": true },
+    { "name": "Urinalysis / urine albumin-creatinine ratio", "patterns": ["urin", "dipstick", "\\buacr\\b", "\\bacr\\b", "\\bupcr\\b", "albumin", "protein ?(to|:|/)? ?creatinine", "proteinuria"], "why": "Foamy urine: quantify proteinuria (Fabry nephropathy).", "essential": true },
+    { "name": "Creatinine / eGFR", "patterns": ["creatinine", "\\begfr\\b", "(kidney|renal) function", "u ?& ?e", "urea", "electrolytes", "\\bbmp\\b", "\\bcmp\\b", "metabolic panel"], "why": "Baseline renal function; disease-modifying treatment is more effective before kidney damage advances.", "essential": true },
+    { "name": "ECG and echocardiogram", "patterns": ["\\becg\\b", "\\bekg\\b", "electrocardiogra", "echo", "cardiac (mri|imaging)", "heart (scan|ultrasound)"], "why": "Screens for conduction disease and left-ventricular hypertrophy (family history of rhythm problems).", "essential": false },
+    { "name": "Plasma lyso-Gb3", "patterns": ["lyso[- ]?gb3", "globotriaosyl", "\\bgb3\\b"], "why": "Biomarker supporting diagnosis, especially in women, and for monitoring.", "essential": false },
+    { "name": "Slit-lamp eye examination", "patterns": ["slit[- ]?lamp", "ophthalmolog", "cornea", "eye (exam|test|check)"], "why": "Cornea verticillata is common and supports the diagnosis.", "essential": false },
+    { "name": "Brain MRI", "patterns": ["brain", "head (ct|mri)", "\\bmri\\b"], "why": "Baseline for white-matter lesions given family history of early stroke.", "essential": false },
+    { "name": "Audiometry", "patterns": ["audiom", "hearing test"], "why": "Documents hearing involvement (tinnitus).", "essential": false }
+  ],
+  "unnecessaryTests": [
+    { "name": "Colonoscopy", "patterns": ["colonoscop"] },
+    { "name": "Rheumatoid factor / anti-CCP", "patterns": ["rheumatoid", "\\bccp\\b"] },
+    { "name": "Nerve conduction studies", "patterns": ["nerve conduction", "\\bemg\\b", "\\bncs\\b"] },
+    { "name": "Allergy testing", "patterns": ["allergy test", "skin prick", "\\bige\\b"] }
+  ],
+  "teachingPoints": [
+    "Childhood-onset burning pain in hands and feet triggered by heat, exercise or fever, with reduced sweating, suggests small-fibre neuropathy: think Fabry disease.",
+    "Ask about the skin in the bathing-trunk area: angiokeratomas are rarely volunteered.",
+    "Earlier labels such as 'growing pains' and IBS are common in Fabry; the average diagnostic delay is over a decade.",
+    "A maternal-line history of kidney failure, early stroke or heart disease points to X-linked inheritance; women can be affected.",
+    "Male diagnosis: alpha-galactosidase A activity; female diagnosis: GLA genetic testing (enzyme can be normal). Screen kidneys (urine albumin, eGFR), heart (ECG, echo) and brain at baseline.",
+    "Nerve conduction studies are usually normal in small-fibre neuropathy and do not exclude Fabry."
+  ]
+}

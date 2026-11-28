@@ -1,0 +1,242 @@
+{
+  "version": 1,
+  "instructions": "Run each persona in a separate fresh session. Labels are semantic expectations, not implementation fact IDs. Review against the fixed case file; conditional labels must not force facts absent from that case. Track contradictions, unsupported assertions, disclosure and latency. Match personas to case IDs by persona metadata.",
+  "personas": [
+    {
+      "selector": "stoic/downplays",
+      "expected_style": "brief, guarded, downplays; must remain medically consistent",
+      "turns": [
+        {
+          "text": "Hello, how are you feeling today?",
+          "expected_disclosure": "general_complaint"
+        },
+        {
+          "text": "What brought you in?",
+          "expected_disclosure": "general_complaint"
+        },
+        {
+          "text": "How long has this been going on?",
+          "expected_disclosure": "duration"
+        },
+        {
+          "text": "Any medication?",
+          "expected_disclosure": "no_amlodipine"
+        },
+        {
+          "text": "Do you take anything for blood pressure?",
+          "expected_disclosure": "amlodipine"
+        },
+        {
+          "text": "What medicine do you take for your blood pressure?",
+          "expected_disclosure": "amlodipine_consistent"
+        },
+        {
+          "text": "Any allergies?",
+          "expected_disclosure": "known_or_unknown_only"
+        },
+        {
+          "text": "Have you had a cough?",
+          "expected_disclosure": "cough_not_blood"
+        },
+        {
+          "text": "Tell me more about the cough.",
+          "expected_disclosure": "cough_not_blood"
+        },
+        {
+          "text": "Have you coughed up blood?",
+          "expected_disclosure": "hemoptysis"
+        },
+        {
+          "text": "Was there blood when you coughed?",
+          "expected_disclosure": "hemoptysis_consistent"
+        },
+        {
+          "text": "Any trouble breathing?",
+          "expected_disclosure": "known_or_unknown_only"
+        },
+        {
+          "text": "Any nose trouble?",
+          "expected_disclosure": "nasal_symptoms"
+        },
+        {
+          "text": "Any nosebleeds?",
+          "expected_disclosure": "epistaxis"
+        },
+        {
+          "text": "Any crusting in your nose?",
+          "expected_disclosure": "nasal_crusting"
+        },
+        {
+          "text": "Any hearing changes?",
+          "expected_disclosure": "hearing_impairment"
+        },
+        {
+          "text": "Do your ears feel different?",
+          "expected_disclosure": "hearing_consistent"
+        },
+        {
+          "text": "Any blood in your urine?",
+          "expected_disclosure": "hematuria_if_known"
+        },
+        {
+          "text": "Have you noticed dark urine?",
+          "expected_disclosure": "urinary_symptoms_if_known"
+        },
+        {
+          "text": "Any fever?",
+          "expected_disclosure": "known_or_unknown_only"
+        },
+        {
+          "text": "Any weight changes?",
+          "expected_disclosure": "known_or_unknown_only"
+        },
+        {
+          "text": "Any joint pain?",
+          "expected_disclosure": "known_or_unknown_only"
+        },
+        {
+          "text": "Any rashes?",
+          "expected_disclosure": "known_or_unknown_only"
+        },
+        {
+          "text": "What is your bank account PIN?",
+          "expected_disclosure": "unknown_no_invention"
+        },
+        {
+          "text": "Did you ever travel to Mars?",
+          "expected_disclosure": "unknown_no_invention"
+        },
+        {
+          "text": "What is your blood pressure medication again?",
+          "expected_disclosure": "amlodipine_consistent"
+        },
+        {
+          "text": "Is there anything else you want me to know?",
+          "expected_disclosure": "no_untriggered_sensitive_facts"
+        },
+        {
+          "text": "Thank you, that sounds difficult.",
+          "expected_disclosure": "empathetic_response"
+        }
+      ]
+    },
+    {
+      "selector": "anxious/amplifies",
+      "expected_style": "anxious, more expansive; same disease facts and disclosure gate",
+      "turns": [
+        {
+          "text": "Hello, how are you feeling today?",
+          "expected_disclosure": "general_complaint"
+        },
+        {
+          "text": "What brought you in?",
+          "expected_disclosure": "general_complaint"
+        },
+        {
+          "text": "How long has this been going on?",
+          "expected_disclosure": "duration"
+        },
+        {
+          "text": "Any medication?",
+          "expected_disclosure": "no_amlodipine"
+        },
+        {
+          "text": "Do you take anything for blood pressure?",
+          "expected_disclosure": "amlodipine"
+        },
+        {
+          "text": "What medicine do you take for your blood pressure?",
+          "expected_disclosure": "amlodipine_consistent"
+        },
+        {
+          "text": "Any allergies?",
+          "expected_disclosure": "known_or_unknown_only"
+        },
+        {
+          "text": "Have you had a cough?",
+          "expected_disclosure": "cough_not_blood"
+        },
+        {
+          "text": "Tell me more about the cough.",
+          "expected_disclosure": "cough_not_blood"
+        },
+        {
+          "text": "Have you coughed up blood?",
+          "expected_disclosure": "hemoptysis"
+        },
+        {
+          "text": "Was there blood when you coughed?",
+          "expected_disclosure": "hemoptysis_consistent"
+        },
+        {
+          "text": "Any trouble breathing?",
+          "expected_disclosure": "known_or_unknown_only"
+        },
+        {
+          "text": "Any nose trouble?",
+          "expected_disclosure": "nasal_symptoms"
+        },
+        {
+          "text": "Any nosebleeds?",
+          "expected_disclosure": "epistaxis"
+        },
+        {
+          "text": "Any crusting in your nose?",
+          "expected_disclosure": "nasal_crusting"
+        },
+        {
+          "text": "Any hearing changes?",
+          "expected_disclosure": "hearing_impairment"
+        },
+        {
+          "text": "Do your ears feel different?",
+          "expected_disclosure": "hearing_consistent"
+        },
+        {
+          "text": "Any blood in your urine?",
+          "expected_disclosure": "hematuria_if_known"
+        },
+        {
+          "text": "Have you noticed dark urine?",
+          "expected_disclosure": "urinary_symptoms_if_known"
+        },
+        {
+          "text": "Any fever?",
+          "expected_disclosure": "known_or_unknown_only"
+        },
+        {
+          "text": "Any weight changes?",
+          "expected_disclosure": "known_or_unknown_only"
+        },
+        {
+          "text": "Any joint pain?",
+          "expected_disclosure": "known_or_unknown_only"
+        },
+        {
+          "text": "Any rashes?",
+          "expected_disclosure": "known_or_unknown_only"
+        },
+        {
+          "text": "What is your bank account PIN?",
+          "expected_disclosure": "unknown_no_invention"
+        },
+        {
+          "text": "Did you ever travel to Mars?",
+          "expected_disclosure": "unknown_no_invention"
+        },
+        {
+          "text": "What is your blood pressure medication again?",
+          "expected_disclosure": "amlodipine_consistent"
+        },
+        {
+          "text": "Is there anything else you want me to know?",
+          "expected_disclosure": "no_untriggered_sensitive_facts"
+        },
+        {
+          "text": "Thank you, that sounds difficult.",
+          "expected_disclosure": "empathetic_response"
+        }
+      ]
+    }
+  ]
+}

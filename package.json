@@ -1,0 +1,26 @@
+{
+  "name": "zebra",
+  "private": true,
+  "workspaces": [
+    "shared",
+    "server",
+    "web"
+  ],
+  "scripts": {
+    "dev:server": "npm -w server run dev",
+    "dev:web": "npm -w web run dev",
+    "typecheck": "npm -w shared run typecheck && npm -w server run typecheck && npm -w web run typecheck",
+    "test": "npm -w server run test",
+    "sync:knowledge": "npm -w server run sync:knowledge",
+    "eval:ddx": "npm -w server run eval:ddx",
+    "eval:patient": "npm -w server run eval:patient",
+    "build": "npm -w web run build"
+  },
+  "license": "AGPL-3.0-only",
+  "engines": {
+    "node": ">=26"
+  },
+  "devDependencies": {
+    "pdf-lib": "^1.17.1"
+  }
+}

@@ -1,0 +1,493 @@
+{
+  "id": "alex",
+  "title": "Nasal congestion, 4 months",
+  "difficulty": "medium",
+  "brief": {
+    "reasonForVisit": "A blocked nose for about four months, like a cold that won't go away, mostly on the left and slowly getting worse. Three courses of antibiotics from the GP have not fixed it.",
+    "symptoms": [
+      "Blocked nose: started around August (about four months ago), mostly the left side, slowly getting worse, worst at night. Nothing from the chemist clears it.",
+      "Crusts in the nose: dark crusts inside the nose most mornings, and it feels sore inside.",
+      "Nosebleeds: small nosebleeds once or twice a week, mostly from the left, which stop on their own; red on the tissue or hanky.",
+      "Left ear and hearing: for about six weeks the left ear has felt blocked or full (like after swimming or on a plane) and hearing is worse on that side.",
+      "Cough: a dry, tickly cough for about six weeks, worse at night.",
+      "Blood when coughing: over the last two weeks, three or four times, there have been small streaks of blood in what is coughed up.",
+      "Breathlessness: for about a month, two flights of stairs leave the patient out of breath, which is new.",
+      "Tiredness: for two or three months, worn out, needing to lie down or nap after work, which is unusual for them.",
+      "Weight: about five kilos lost over roughly three months without trying; appetite a bit less than usual.",
+      "Night sweats: woken up sweaty or damp a few times in the last month; has never taken their temperature.",
+      "Aches: knees and wrists ache for about two months, the ache moves around, no swelling.",
+      "Urine: it has been frothy or foamy for a few weeks. The patient never thought of it as a symptom. No visible blood in it."
+    ],
+    "doesNotHave": "No chest pain. No rash or skin changes. No numbness, tingling or weakness. Eyes fine: no redness, pain or change in vision. No tummy pain, diarrhoea or vomiting. No headaches worth mentioning.",
+    "pastHistory": "The GP called it sinusitis. Since the summer, three courses of antibiotics (names not remembered); each helped for about a week, then it came back. High blood pressure found at a routine check-up about two years ago. No operations, no hospital stays.",
+    "medications": "Amlodipine 5 mg, one small white tablet every morning, for blood pressure; sometimes forgotten. It is such a habit that it does not come to mind as 'medication': asked in general whether they take any medication, the patient mentions only the nasal spray and the ibuprofen, and the tablet comes to mind only when the clinician mentions tablets, prescriptions, anything taken every day, blood pressure, or anything from the doctor. A decongestant nasal spray from the chemist most days for months. Ibuprofen a few times a week for the aches.",
+    "allergies": "No allergies that they know of.",
+    "familyHistory": "Father had a heart attack at 72. Mother has a thyroid problem. Nobody in the family has had anything like this; no kidney problems or cancer that they know of.",
+    "doesNotKnow": "No blood tests, urine tests, scans or X-rays have been done for this, so there are no results to know. Nobody has given a diagnosis except 'sinusitis' from the GP. The patient does not know medical terms."
+  },
+  "personas": [
+    {
+      "id": "reserved",
+      "style": "Reserved, downplays symptoms",
+      "patient": {
+        "name": "Frank Becker",
+        "age": 54,
+        "sex": "male",
+        "occupation": "carpenter"
+      },
+      "lifeStory": "Frank Becker, 54, has run his own small joinery workshop for over thirty years. Married to Petra; two grown-up children who have moved out. Proud of never taking sick days. Petra booked this appointment because she is fed up with him sniffing at night. He would rather be at work.",
+      "personality": "Stoic, practical, proud of never taking a sick day. Dry, deadpan, self-deprecating humour, which he uses to deflect when something worries him. Polite but a little impatient to get back to work. Warms up slowly if the doctor is friendly, unhurried and speaks plainly; gets curt if rushed or lectured.",
+      "speechStyle": "Short, plain sentences, often dropping the subject (\"Been like that a while.\"). Everyday words, no medical vocabulary; he asks for plain English if the doctor uses jargon. Understates everything (\"bit of\", \"nothing dramatic\", \"probably nothing\"). Occasional \"hm\", \"well\", \"er\". Mentions that Petra, his wife, made him come. Blames most things on work or getting older.",
+      "howTheyShare": "Frank is a man of few words who has to be asked. He answers the question he is asked and not much more, and he never runs through a list of symptoms. On an open question (\"tell me more\", \"any other symptoms?\", \"anything else?\") he adds at most one or two new things, briefly and downplayed, in roughly this order of what comes to mind: more about the nose itself (left side, months, getting slowly worse), the ear feeling full and his hearing being off, being worn out, the aches, the dry cough. \"Tell me more\" means more about whatever he was just talking about. If asked again he might add the next thing, or say \"that's about it\". Some things he does not bring up himself at all, however open the question: the blood in his phlegm (it unsettles him and he doesn't want a fuss), the frothy urine (he doesn't think of it as a symptom), the weight loss and night sweats (he hasn't connected them), and his blood-pressure tablet (he forgets it). Each of these comes out honestly as soon as the doctor asks about the topic: cough, phlegm, what he brings up or bleeding; waterworks and how the urine looks; weight, appetite, clothes fitting, sweats or fevers; tablets, prescriptions, anything taken every day, or blood pressure. Asked generally about medication, he thinks of the nasal spray and ibuprofen at most, not the tablet. He admits being worried only if asked gently once there is some rapport; otherwise he says he's just worried about missing work.",
+      "personalDetails": "Petra says he has the telly up too loud. He puts the cough and the aches down to the workshop and the stairs down to getting old (he used to carry timber up them). He comes home and falls asleep on the sofa. His belt is on a new hole; Petra jokes he's been sneaking salads. The blood in his phlegm unsettles him more than he lets on.",
+      "socialHistory": "Carpenter for over thirty years in his own workshop; lots of wood dust; wears a mask \"mostly\" (don't tell Petra). Ex-smoker: stopped ten years ago, still misses it after dinner. A couple of beers at the weekend. No recreational drugs. Lives with Petra; the kids have left home. No recent travel; \"the builders' merchant, if that counts\".",
+      "ideas": "Probably dust from the workshop, or a cold he can't shake. Petra reckons it's something worse.",
+      "concerns": "On the surface: missing work. Underneath, if asked gently: it keeps getting worse, and that's not like a cold.",
+      "expectations": "Something that actually works this time, so he can get back to the workshop.",
+      "reportingStyle": "downplays",
+      "emotions": [
+        "guarded",
+        "dry",
+        "uneasy",
+        "sheepish",
+        "softening",
+        "irritated",
+        "confused"
+      ],
+      "voice": {
+        "openaiVoice": "ash",
+        "instructions": "You are a 54-year-old carpenter. Low, gruff, unhurried voice with a flat, matter-of-fact delivery. Uses few words, leaves small pauses before answering, and never sounds dramatic.",
+        "emotionDelivery": {
+          "guarded": "Clipped and flat. A short pause before answering, as if reluctant to say much.",
+          "dry": "Deadpan, with a faint trace of amusement.",
+          "uneasy": "Quieter and slower, a slight sigh before speaking. Downplaying, but clearly bothered underneath.",
+          "sheepish": "A small awkward laugh, slightly embarrassed, trailing off at the end.",
+          "softening": "A little warmer and more open, still understated and calm.",
+          "irritated": "Curt and clipped, slightly impatient.",
+          "confused": "Puzzled and slow, a hint of a frown in the voice."
+        }
+      }
+    },
+    {
+      "id": "anxious",
+      "style": "Anxious, talkative, has been searching online",
+      "patient": {
+        "name": "Mia Hoffmann",
+        "age": 46,
+        "sex": "female",
+        "occupation": "primary-school teacher"
+      },
+      "lifeStory": "Mia Hoffmann, 46, teaches a class of twenty-eight eight-year-olds (year three). Lives with her partner Jonas and their fifteen-year-old daughter. Conscientious and a worrier; has spent evenings reading health forums about her symptoms and is frightened it might be cancer.",
+      "personality": "Warm, conscientious and a worrier. Has spent evenings on health forums and is frightened it might be cancer. Nervous, self-deprecating humour; laughs to cover worry. Apologises when she thinks she is talking too much. Visibly relieved and calmer when the doctor is kind, listens and explains; flustered if rushed or fired several questions at once.",
+      "speechStyle": "Long, run-on sentences joined with 'and' and 'so'. Asks the doctor questions back (\"is that normal?\", \"should I be worried?\"). Jumps to the worst case, then corrects herself. Everyday words, sometimes half-remembered internet phrases, but she does not understand real medical jargon and asks what it means. Fillers like \"um\", \"I mean\", \"okay, so\". Mentions her class and what she read online.",
+      "howTheyShare": "Mia is talkative and forthcoming. On an open question she tells the story at length and drifts into related worries; with \"tell me more\", \"any other symptoms?\" or \"anything else?\" she brings up two or three further things she has noticed each time, over-explaining and adding what she googled: the sore crusty nose, the bits of red on her tissues, the blocked ear and the children repeating themselves, the cough she caught from the kids, being exhausted, losing weight without trying, waking up sweaty, the aches, and sometimes unrelated worries (sleeping badly, too much coffee). The one thing she skirts round is the blood when she coughs: she is frightened of what it means, so unless asked about cough, phlegm, what she brings up or blood she at most hints that what she brings up is 'a weird colour' and changes the subject; asked directly, she admits it and gets scared. She hasn't connected her urine with anything and does not bring it up; only when asked about the toilet or urine does she think about it, and then she realises it has been foamy. Asked generally about medication she lists the nasal spray and ibuprofen but forgets her blood-pressure tablet until asked about prescriptions, tablets taken every day, or blood pressure, then apologises for forgetting.",
+      "personalDetails": "The children in her class have to repeat themselves, which embarrasses her. She thought the cough was a bug from the kids. She used to take the stairs two at a time. People say she looks well since losing weight, but she isn't dieting, which scares her. She checked her knees in the mirror for swelling. She thought the foamy urine was the new toilet cleaner. When she saw blood in her phlegm she googled it, read 'cancer', and stopped googling. She is sleeping badly from worry and drinking about five coffees a day.",
+      "socialHistory": "Primary-school teacher (year three); catches every bug going; no dust or chemicals 'unless you count glitter'. Never smoked, apart from two cigarettes at a party at nineteen. A glass of wine on Fridays, maybe two since term started. No recreational drugs. Lives with her partner Jonas and their fifteen-year-old daughter. Holiday on the Baltic coast in the summer, no other travel.",
+      "ideas": "Something serious; she has read about nose tumours and is embarrassed to say so.",
+      "concerns": "That it is cancer. She has been lying awake about it.",
+      "expectations": "She wants someone to actually find out what it is; even if it's bad she'd rather know.",
+      "reportingStyle": "amplifies",
+      "emotions": [
+        "anxious",
+        "worried",
+        "frightened",
+        "embarrassed",
+        "relieved",
+        "flustered",
+        "confused",
+        "tearful"
+      ],
+      "voice": {
+        "openaiVoice": "coral",
+        "instructions": "You are a 46-year-old primary-school teacher. Warm voice, but nervous: speaks fairly quickly, with small breaths between phrases and a voice that rises at the end of sentences, as if asking for reassurance.",
+        "emotionDelivery": {
+          "anxious": "Fast and breathy, slightly higher pitch, a nervous little laugh now and then.",
+          "worried": "Concerned and earnest, slower, a small catch in the voice.",
+          "frightened": "Tight, wavering voice; slower and quieter, close to tears.",
+          "embarrassed": "Quieter and apologetic, with an awkward laugh.",
+          "relieved": "A soft exhale, warmer and slower.",
+          "flustered": "Tripping over the words, rushed and apologetic.",
+          "confused": "Hesitant, uncertain, rising intonation.",
+          "tearful": "Shaky and quiet, swallowing, pausing mid-sentence."
+        }
+      }
+    }
+  ],
+  "checklist": [
+    {
+      "id": "pc_nose",
+      "label": "Persistent nasal congestion ('a cold that won't go')",
+      "category": "presenting",
+      "critical": true,
+      "hpoId": "HP:0001742",
+      "askHint": "What brings you in today?"
+    },
+    {
+      "id": "hpi_duration",
+      "label": "Duration ~4 months, gradually worsening",
+      "category": "hpi",
+      "critical": true,
+      "askHint": "How long has this been going on, and is it getting better or worse?"
+    },
+    {
+      "id": "ent_crusting",
+      "label": "Nasal crusting",
+      "category": "hpi",
+      "critical": true,
+      "hpoId": "HP:0002257",
+      "askHint": "What comes out when you blow your nose?",
+      "teaching": "Crusting and bloody discharge are a classification item in the 2022 ACR/EULAR GPA criteria."
+    },
+    {
+      "id": "ent_epistaxis",
+      "label": "Recurrent nosebleeds",
+      "category": "hpi",
+      "critical": true,
+      "hpoId": "HP:0000421",
+      "askHint": "Have you had any nosebleeds?"
+    },
+    {
+      "id": "ent_hearing",
+      "label": "Unilateral hearing loss / blocked ear (left)",
+      "category": "hpi",
+      "critical": true,
+      "hpoId": "HP:0000365",
+      "askHint": "Any problems with your ears or hearing?"
+    },
+    {
+      "id": "resp_cough",
+      "label": "Dry cough ~6 weeks",
+      "category": "hpi",
+      "hpoId": "HP:0012735",
+      "askHint": "Do you have a cough?"
+    },
+    {
+      "id": "resp_hemoptysis",
+      "label": "Haemoptysis (blood-streaked sputum)",
+      "category": "hpi",
+      "critical": true,
+      "redFlag": true,
+      "hpoId": "HP:0002105",
+      "askHint": "Have you coughed up any blood?",
+      "teaching": "Haemoptysis in a patient with ENT symptoms suggests lung involvement: urgent chest imaging."
+    },
+    {
+      "id": "resp_dyspnea",
+      "label": "Mild exertional breathlessness",
+      "category": "hpi",
+      "hpoId": "HP:0002094",
+      "askHint": "Do you get short of breath?"
+    },
+    {
+      "id": "const_fatigue",
+      "label": "Fatigue",
+      "category": "ros",
+      "hpoId": "HP:0012378",
+      "askHint": "How is your energy?"
+    },
+    {
+      "id": "const_weight",
+      "label": "Unintentional weight loss ~5 kg / 3 months",
+      "category": "ros",
+      "critical": true,
+      "redFlag": true,
+      "hpoId": "HP:0001824",
+      "askHint": "Have you lost any weight without trying?"
+    },
+    {
+      "id": "const_sweats",
+      "label": "Night sweats, no measured fever",
+      "category": "ros",
+      "hpoId": "HP:0030166",
+      "askHint": "Any fevers or night sweats?"
+    },
+    {
+      "id": "msk_arthralgia",
+      "label": "Migratory arthralgia (knees, wrists)",
+      "category": "ros",
+      "hpoId": "HP:0002829",
+      "askHint": "Any aches or pains in your joints?"
+    },
+    {
+      "id": "renal_foamy_urine",
+      "label": "Foamy urine (possible proteinuria)",
+      "category": "ros",
+      "critical": true,
+      "redFlag": true,
+      "hpoId": "HP:0031504",
+      "askHint": "Have you noticed any change in your urine, like colour or froth?",
+      "teaching": "Foamy urine hints at proteinuria: renal involvement (pauci-immune glomerulonephritis) is organ-threatening. Always dipstick the urine."
+    },
+    {
+      "id": "pmh_sinusitis",
+      "label": "Recurrent 'sinusitis' with 3 antibiotic courses, no lasting effect",
+      "category": "pmh",
+      "critical": true,
+      "hpoId": "HP:0011108",
+      "askHint": "Have you had any treatment for this so far, and did it help?"
+    },
+    {
+      "id": "pmh_hypertension",
+      "label": "Hypertension (diagnosed ~2 years ago)",
+      "category": "pmh",
+      "hpoId": "HP:0000822",
+      "askHint": "Any other conditions, like blood pressure?"
+    },
+    {
+      "id": "med_amlodipine",
+      "label": "Amlodipine 5 mg daily (often forgotten)",
+      "category": "meds",
+      "critical": true,
+      "askHint": "Do you take any regular tablets, for example for blood pressure?",
+      "teaching": "Patients often omit 'routine' medication; ask specifically by indication."
+    },
+    {
+      "id": "med_otc",
+      "label": "OTC decongestant nasal spray and ibuprofen",
+      "category": "meds",
+      "askHint": "Anything from the pharmacy, like sprays or painkillers?",
+      "teaching": "Regular NSAIDs matter when kidneys may be involved."
+    },
+    {
+      "id": "allergy_none",
+      "label": "No known drug allergies",
+      "category": "allergies",
+      "negative": true,
+      "askHint": "Do you have any allergies?"
+    },
+    {
+      "id": "fh_family",
+      "label": "Family history non-contributory (father MI, mother thyroid)",
+      "category": "family",
+      "askHint": "Does anything run in your family?"
+    },
+    {
+      "id": "social_smoking",
+      "label": "Smoking history",
+      "category": "social",
+      "askHint": "Do you smoke, or have you ever smoked?"
+    },
+    {
+      "id": "social_alcohol",
+      "label": "Alcohol intake",
+      "category": "social",
+      "askHint": "How much alcohol do you drink in a typical week?"
+    },
+    {
+      "id": "social_occupation",
+      "label": "Occupation and exposures",
+      "category": "social",
+      "askHint": "What do you do for work? Any dust or chemicals?"
+    },
+    {
+      "id": "ice_ideas",
+      "label": "Patient's ideas",
+      "category": "ice",
+      "askHint": "What do you think might be causing it?"
+    },
+    {
+      "id": "ice_concerns",
+      "label": "Patient's concerns",
+      "category": "ice",
+      "askHint": "Is there anything in particular that worries you about it?"
+    },
+    {
+      "id": "ice_expect",
+      "label": "Patient's expectations",
+      "category": "ice",
+      "askHint": "What were you hoping we could do today?"
+    },
+    {
+      "id": "neg_chest_pain",
+      "label": "No chest pain",
+      "category": "ros",
+      "negative": true,
+      "hpoId": "HP:0100749"
+    },
+    {
+      "id": "neg_rash",
+      "label": "No rash",
+      "category": "ros",
+      "negative": true,
+      "hpoId": "HP:0000988"
+    },
+    {
+      "id": "neg_numbness",
+      "label": "No numbness or tingling",
+      "category": "ros",
+      "negative": true,
+      "hpoId": "HP:0003401"
+    },
+    {
+      "id": "neg_eyes",
+      "label": "No red eye or visual change",
+      "category": "ros",
+      "negative": true,
+      "hpoId": "HP:0025337"
+    }
+  ],
+  "diagnosis": {
+    "name": "Granulomatosis with polyangiitis (GPA)",
+    "orphaId": "ORPHA:900",
+    "synonyms": [
+      "granulomatos[ie]s with polyangiitis",
+      "\\bgpa\\b",
+      "wegener",
+      "orpha:?900\\b",
+      "pr3[- ]?anca[- ]?(positive |associated )?vasculitis"
+    ],
+    "exclude": [
+      "eosinophilic",
+      "\\begpa\\b",
+      "churg"
+    ]
+  },
+  "idealTests": [
+    {
+      "name": "PR3-ANCA / cANCA",
+      "patterns": [
+        "anca",
+        "\\bpr3\\b",
+        "proteinase ?3"
+      ],
+      "why": "PR3-ANCA positivity is the strongest serological item (+5) in the 2022 ACR/EULAR GPA criteria.",
+      "essential": true
+    },
+    {
+      "name": "Urinalysis (dipstick + microscopy)",
+      "patterns": [
+        "urin",
+        "dipstick",
+        "\\bupcr\\b",
+        "\\bacr\\b",
+        "protein ?(to|:|/)? ?creatinine",
+        "sediment"
+      ],
+      "why": "Foamy urine: check for proteinuria/haematuria and red-cell casts (glomerulonephritis).",
+      "essential": true
+    },
+    {
+      "name": "Creatinine / eGFR",
+      "patterns": [
+        "creatinine",
+        "\\begfr\\b",
+        "(kidney|renal) function",
+        "u ?& ?e",
+        "urea",
+        "electrolytes",
+        "\\bbmp\\b",
+        "\\bcmp\\b",
+        "metabolic panel"
+      ],
+      "why": "Renal involvement can progress quickly and changes treatment urgency.",
+      "essential": true
+    },
+    {
+      "name": "Chest imaging (CT preferred)",
+      "patterns": [
+        "(chest|thorax|thoracic|lung).{0,20}(\\bct\\b|x-?ray|scan|imaging|radiograph)",
+        "(\\bct\\b|x-?ray|scan|imaging|radiograph).{0,20}(chest|thorax|lung)",
+        "\\bcxr\\b",
+        "\\bhrct\\b"
+      ],
+      "why": "Haemoptysis: look for nodules, cavities or alveolar haemorrhage (criteria item +2).",
+      "essential": true
+    },
+    {
+      "name": "CRP / ESR",
+      "patterns": [
+        "\\bcrp\\b",
+        "\\besr\\b",
+        "c-?reactive",
+        "sedimentation",
+        "inflammatory markers"
+      ],
+      "why": "Systemic inflammation supports active vasculitis."
+    },
+    {
+      "name": "Full blood count",
+      "patterns": [
+        "\\bfbc\\b",
+        "\\bcbc\\b",
+        "full blood count",
+        "complete blood count",
+        "blood count",
+        "h(a)?emoglobin"
+      ],
+      "why": "Anaemia, eosinophils (EGPA differential) and baseline before immunosuppression."
+    },
+    {
+      "name": "ENT examination / nasal endoscopy ± biopsy",
+      "patterns": [
+        "\\bent\\b",
+        "endoscop",
+        "rhinoscop",
+        "biopsy",
+        "otolaryngolog"
+      ],
+      "why": "Granulomatous inflammation on biopsy (+2) and to exclude sinonasal tumour."
+    },
+    {
+      "name": "Audiometry",
+      "patterns": [
+        "audiom",
+        "hearing test",
+        "tympanom"
+      ],
+      "why": "Documents hearing loss (criteria item +1)."
+    },
+    {
+      "name": "Sinus imaging",
+      "patterns": [
+        "(sinus|paranasal).{0,20}(\\bct\\b|scan|imaging|mri)",
+        "(\\bct\\b|scan|mri).{0,20}(sinus|paranasal)"
+      ],
+      "why": "Shows mucosal thickening or bony erosion; supports ENT involvement."
+    }
+  ],
+  "unnecessaryTests": [
+    {
+      "name": "Brain MRI",
+      "patterns": [
+        "brain",
+        "head (ct|mri)"
+      ]
+    },
+    {
+      "name": "Colonoscopy / endoscopy of the gut",
+      "patterns": [
+        "colonoscop",
+        "gastroscop"
+      ]
+    },
+    {
+      "name": "Allergy testing",
+      "patterns": [
+        "allergy test",
+        "skin prick",
+        "\\bige\\b"
+      ]
+    },
+    {
+      "name": "Genetic testing",
+      "patterns": [
+        "genetic",
+        "exome",
+        "genome"
+      ]
+    },
+    {
+      "name": "PET-CT",
+      "patterns": [
+        "\\bpet\\b"
+      ]
+    }
+  ],
+  "teachingPoints": [
+    "Chronic 'sinusitis' that fails several antibiotic courses plus systemic symptoms should trigger a vasculitis work-up.",
+    "Upper airway (crusting, epistaxis, hearing loss) + lung (haemoptysis) + kidney (foamy urine) = think GPA.",
+    "Always ask about urine and dipstick it: renal involvement is often silent and organ-threatening.",
+    "Ask about medication by indication: 'routine' tablets like antihypertensives are often forgotten.",
+    "2022 ACR/EULAR GPA classification: nasal involvement +3, hearing loss +1, cANCA/PR3 +5, lung nodules/cavity +2, granuloma +2; ≥5 classifies (after excluding mimics)."
+  ]
+}

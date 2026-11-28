@@ -1,0 +1,19 @@
+{
+  "patient": {"id":"gpa-showcase-001", "displayName":"Max Beispiel", "ageYears":54,"sex":"male","conditions":[],"observations":[],"reports":[],"medications":[],"provenance":{"dataset":"synthetische Demo"}},
+  "diagnosis":{"diseaseId":"ORPHA:900","name":"Granulomatose mit Polyangiitis","icd10":"M31.3"},
+  "findings":[
+    {"id":"1","hpoId":"HP:0004408","label":"Nasenkrusten und Epistaxis","assertion":"present","source":"patient_reported","reliability":1},
+    {"id":"2","hpoId":"HP:0000365","label":"Hörverlust","assertion":"present","source":"clinician_observed","reliability":1},
+    {"id":"3","hpoId":"HP:0012735","label":"Hämoptyse","assertion":"present","source":"patient_reported","reliability":1},
+    {"id":"4","hpoId":"HP:0006530","label":"Pulmonale Rundherde mit Kavitation","assertion":"present","source":"imaging","reliability":1},
+    {"id":"5","hpoId":"HP:0000790","label":"Hämaturie","assertion":"present","source":"lab","reliability":1},
+    {"id":"6","hpoId":"HP:0030157","label":"PR3-ANCA positiv","assertion":"present","source":"lab","reliability":1},
+    {"id":"7","hpoId":"HP:0001879","label":"Eosinophile normal","assertion":"present","source":"lab","reliability":1}
+  ],
+  "treatment":{"name":"Mycophenolatmofetil","activeSubstance":"Mycophenolatmofetil","status":"off_label","region":"EU","indicationText":"EU-zugelassen zur Prophylaxe akuter Transplantatabstoßung (EMA EPAR)","evidence":[]},
+  "evidence":[
+    {"title":"DGRh S3-Leitlinie ANCA-assoziierte Vaskulitiden v1.1 Empfehlung 5.2","source":"DGRh","url":"https://link.springer.com/article/10.1007/s00393-024-01597-6"},
+    {"title":"MYCYC NCT00414128, Jones et al., Ann Rheum Dis 2019;78:399-405","source":"MYCYC","url":"https://ard.bmj.com/content/78/3/399"},
+    {"title":"EMA EPAR (Mycophenolatmofetil)","source":"EMA","url":"https://www.ema.europa.eu/en/medicines/human/EPAR/cellcept"}
+  ]
+}

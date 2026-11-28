@@ -1,0 +1,29 @@
+{
+  "name": "@zebra/server",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch --env-file-if-exists=../.env src/index.ts",
+    "start": "tsx --env-file-if-exists=../.env src/index.ts",
+    "typecheck": "tsc --noEmit -p .",
+    "test": "vitest run",
+    "sync:knowledge": "tsx src/knowledge/sync.ts",
+    "eval:ddx": "tsx src/eval/ddx/run.ts",
+    "eval:patient": "tsx --env-file-if-exists=../.env src/eval/patient/run.ts"
+  },
+  "dependencies": {
+    "fast-xml-parser": "^5.12.1",
+    "fastify": "^5.12.8",
+    "openai": "^7.65.0",
+    "pdf-lib": "^1.17.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  },
+  "license": "AGPL-3.0-only"
+}

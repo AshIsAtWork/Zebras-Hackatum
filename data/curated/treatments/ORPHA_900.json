@@ -1,0 +1,121 @@
+[
+  {
+    "name": "rituximab",
+    "activeSubstance": "rituximab",
+    "status": "authorised",
+    "region": "EU",
+    "evidence": [
+      {
+        "title": "EMA EPAR (rituximab)",
+        "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/mabthera",
+        "source": "EMA"
+      }
+    ],
+    "indicationText": "With glucocorticoids for adults with severe, active GPA/MPA."
+  },
+  {
+    "name": "avacopan",
+    "activeSubstance": "avacopan",
+    "status": "revoked",
+    "region": "EU",
+    "evidence": [
+      {
+        "title": "EMA EPAR (avacopan)",
+        "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tavneos",
+        "source": "EMA"
+      },
+      {
+        "title": "EMA referral (avacopan)",
+        "url": "https://www.ema.europa.eu/en/medicines/human/referrals/tavneos",
+        "source": "EMA"
+      }
+    ],
+    "notes": "EU marketing authorisation revoked 4 August 2026 after pivotal ADVOCATE data could no longer be relied on. Older DGRh S3 and EULAR 2022 guidelines still mention it."
+  },
+  {
+    "name": "cyclophosphamide",
+    "activeSubstance": "cyclophosphamide",
+    "status": "authorised",
+    "region": "DE",
+    "evidence": [
+      {
+        "title": "cyclophosphamide Fachinformation section 4.1",
+        "url": "https://www.baxter.de/sites/g/files/ebysai1301/files/2025-02/endoxan-fs.pdf",
+        "source": "Baxter"
+      }
+    ],
+    "indicationText": "Severe progressive Wegener’s granulomatosis for the stated formulations."
+  },
+  {
+    "name": "mycophenolate mofetil",
+    "activeSubstance": "mycophenolate mofetil",
+    "status": "off_label",
+    "region": "EU",
+    "evidence": [
+      {
+        "title": "EMA EPAR (mycophenolate mofetil)",
+        "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/cellcept",
+        "source": "EMA"
+      },
+      {
+        "title": "DGRh S3 guideline v1.1",
+        "url": "https://link.springer.com/article/10.1007/s00393-024-01597-6",
+        "source": "DGRh"
+      },
+      {
+        "title": "MYCYC trial NCT00414128",
+        "url": "https://ard.bmj.com/content/78/3/399",
+        "source": "Annals of the Rheumatic Diseases"
+      },
+      {
+        "title": "Anlage VI",
+        "url": "https://www.g-ba.de/richtlinien/anlage/15/",
+        "source": "G-BA"
+      }
+    ],
+    "indicationText": "EMA indication is transplant rejection prophylaxis only.",
+    "notes": "DGRh S3 recommendation 5.2: alternative for remission induction in non-organ-threatening GPA/MPA. MYCYC: non-inferior 6-month remission versus cyclophosphamide, but relapses 33% versus 19%, particularly PR3-positive; excluded life-threatening disease and eGFR <15. G-BA Anlage VI has no verified GPA-specific off-label decision; myasthenia gravis and lupus nephritis entries do not transfer."
+  },
+  {
+    "name": "methotrexate",
+    "activeSubstance": "methotrexate",
+    "status": "off_label",
+    "region": "DE",
+    "evidence": [
+      {
+        "title": "DGRh S3 guideline v1.1",
+        "url": "https://link.springer.com/article/10.1007/s00393-024-01597-6",
+        "source": "DGRh"
+      }
+    ],
+    "notes": "Guideline option for non-organ-threatening GPA and maintenance alternative; verify the specific product’s SmPC section 4.1."
+  },
+  {
+    "name": "azathioprine",
+    "activeSubstance": "azathioprine",
+    "status": "off_label",
+    "region": "DE",
+    "evidence": [
+      {
+        "title": "DGRh S3 guideline v1.1",
+        "url": "https://link.springer.com/article/10.1007/s00393-024-01597-6",
+        "source": "DGRh"
+      }
+    ],
+    "notes": "Maintenance alternative; German product labels list polyarteritis nodosa, not GPA. Verify product SmPC."
+  },
+  {
+    "name": "intravenous immunoglobulin",
+    "activeSubstance": "intravenous immunoglobulin",
+    "status": "unknown",
+    "region": "EU",
+    "evidence": [
+      {
+        "title": "EULAR recommendations 2022",
+        "url": "https://ard.bmj.com/content/83/1/30",
+        "source": "EULAR"
+      }
+    ],
+    "notes": "Refractory disease per EULAR supplementary evidence; product-dependent status."
+  }
+]

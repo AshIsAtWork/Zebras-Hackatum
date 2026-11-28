@@ -1,0 +1,73 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    { "resource": {
+      "resourceType": "Patient", "id": "cf-demo-001", "name": [{ "text": "Jonas Winter" }],
+      "gender": "male", "birthDate": "2001-11-22",
+      "extension": [{ "url": "https://zebra.example/fhir/StructureDefinition/age-years", "valueInteger": 24 }]
+    } },
+    { "resource": {
+      "resourceType": "Condition", "id": "cf-bronchiectasis", "subject": { "reference": "Patient/cf-demo-001" },
+      "code": { "text": "Non-localised bronchiectasis" }, "onsetDateTime": "2023-05-16"
+    } },
+    { "resource": {
+      "resourceType": "Condition", "id": "cf-sinusitis", "subject": { "reference": "Patient/cf-demo-001" },
+      "code": { "text": "Chronic rhinosinusitis" }, "onsetDateTime": "2016"
+    } },
+    { "resource": {
+      "resourceType": "Observation", "id": "cf-cough", "status": "final", "subject": { "reference": "Patient/cf-demo-001" },
+      "code": { "coding": [{ "system": "http://purl.obolibrary.org/obo/hp.owl", "code": "HP:0034315", "display": "Chronic cough" }] },
+      "extension": [{ "url": "https://zebra.example/fhir/StructureDefinition/evidence-source", "valueCode": "patient_reported" }],
+      "valueBoolean": true, "effectiveDateTime": "2026-04-14"
+    } },
+    { "resource": {
+      "resourceType": "Observation", "id": "cf-infections", "status": "final", "subject": { "reference": "Patient/cf-demo-001" },
+      "code": { "coding": [{ "system": "http://purl.obolibrary.org/obo/hp.owl", "code": "HP:0002205", "display": "Recurrent respiratory infections" }] },
+      "extension": [{ "url": "https://zebra.example/fhir/StructureDefinition/evidence-source", "valueCode": "history" }],
+      "valueBoolean": true, "effectiveDateTime": "2026-04-14"
+    } },
+    { "resource": {
+      "resourceType": "Observation", "id": "cf-steatorrhea", "status": "final", "subject": { "reference": "Patient/cf-demo-001" },
+      "code": { "coding": [{ "system": "http://purl.obolibrary.org/obo/hp.owl", "code": "HP:0002570", "display": "Steatorrhea" }] },
+      "extension": [{ "url": "https://zebra.example/fhir/StructureDefinition/evidence-source", "valueCode": "patient_reported" }],
+      "valueBoolean": true, "effectiveDateTime": "2026-04-14"
+    } },
+    { "resource": {
+      "resourceType": "Observation", "id": "cf-ct-finding", "status": "final", "subject": { "reference": "Patient/cf-demo-001" },
+      "category": [{ "coding": [{ "code": "imaging" }] }],
+      "code": { "coding": [{ "system": "http://purl.obolibrary.org/obo/hp.owl", "code": "HP:0002110", "display": "Bronchiectasis" }] },
+      "valueBoolean": true, "effectiveDateTime": "2026-04-14"
+    } },
+    { "resource": {
+      "resourceType": "Observation", "id": "cf-sweat", "status": "final", "subject": { "reference": "Patient/cf-demo-001" },
+      "category": [{ "coding": [{ "code": "laboratory" }] }],
+      "code": { "coding": [{ "system": "http://purl.obolibrary.org/obo/hp.owl", "code": "HP:0012236", "display": "Elevated sweat chloride" }] },
+      "valueBoolean": true, "interpretation": [{ "text": "83 mmol/L; repeat 88 mmol/L" }], "effectiveDateTime": "2026-04-20"
+    } },
+    { "resource": {
+      "resourceType": "Observation", "id": "cf-elastase", "status": "final", "subject": { "reference": "Patient/cf-demo-001" },
+      "category": [{ "coding": [{ "code": "laboratory" }] }], "code": { "text": "Faecal elastase-1" },
+      "valueQuantity": { "value": 72, "unit": "µg/g" }, "interpretation": [{ "text": "Low" }], "effectiveDateTime": "2026-04-14"
+    } },
+    { "resource": {
+      "resourceType": "DiagnosticReport", "id": "cf-labs", "status": "final", "subject": { "reference": "Patient/cf-demo-001" },
+      "category": [{ "coding": [{ "code": "LAB" }] }], "code": { "text": "Sweat testing and faecal elastase" }, "effectiveDateTime": "2026-04-20",
+      "conclusion": "Sweat chloride 83 and 88 mmol/L on separate collection dates. Faecal elastase-1 72 µg/g on a formed stool sample."
+    } },
+    { "resource": {
+      "resourceType": "DiagnosticReport", "id": "cf-chest-ct", "status": "final", "subject": { "reference": "Patient/cf-demo-001" },
+      "category": [{ "coding": [{ "code": "RAD" }] }], "code": { "text": "High-resolution chest CT" }, "effectiveDateTime": "2026-04-14",
+      "conclusion": "Bilateral upper-lobe-predominant bronchiectasis with mucus plugging. No focal lobar consolidation."
+    } },
+    { "resource": {
+      "resourceType": "MedicationStatement", "id": "cf-saline", "status": "active", "subject": { "reference": "Patient/cf-demo-001" },
+      "medicationCodeableConcept": { "text": "Nebulised hypertonic saline for airway clearance" }
+    } },
+    { "resource": {
+      "resourceType": "DocumentReference", "id": "cf-note", "status": "current", "subject": { "reference": "Patient/cf-demo-001" },
+      "description": "Synthetic adult respiratory chart: 24-year-old with productive cough since school age, several treated chest infections and a history of sinus symptoms. Over the last year he has noticed bulky oily stools and difficulty gaining weight. No genetic result is recorded.",
+      "content": [{ "attachment": { "contentType": "text/plain", "title": "Synthetic clinical narrative" } }]
+    } }
+  ]
+}
