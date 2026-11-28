@@ -1,0 +1,21 @@
+# dependencies & builds
+node_modules
+dist
+*.tsbuildinfo
+
+# local secrets — never commit (use .env.example as the template)
+.env
+.env.*
+!.env.example
+
+# downloaded / generated data (recreate with scripts/fetch-demo-data.sh)
+data/raw
+data/derived
+data/cache
+
+# logs, editor and agent scratch
+*.log
+.DS_Store
+.vscode
+.idea
+.opencode

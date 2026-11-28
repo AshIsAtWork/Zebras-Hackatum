@@ -43,7 +43,7 @@ small { color: var(--z-muted); }
 .z-user small { display: block; text-transform: capitalize; }
 .z-skip { position: fixed; left: 12px; top: 8px; z-index: 2; padding: 8px 14px; background: white; transform: translateY(-150%); }
 .z-skip:focus { transform: none; }
-.z-main { padding-block: 20px 64px; }
+.z-main { --z-main-bottom-space: 64px; padding-block: 20px var(--z-main-bottom-space); }
 .z-main > p { margin-block: 12px; }
 .z-page-heading { display: flex; align-items: end; justify-content: space-between; gap: 20px; margin-bottom: 14px; }
 .z-page-heading p, .z-section-head p { color: var(--z-muted); margin-top: 4px; }
@@ -225,16 +225,19 @@ summary { color: var(--z-accent); font-weight: 650; cursor: pointer; width: fit-
 .z-clamp p { margin-top: 4px; }
 .z-nowrap { white-space: nowrap; }
 
-/* ---- Wide screens: differential stays in view beside the evidence it reacts to ---- */
+/* ---- Wide screens: keep the differential in view through the entire case ---- */
 .z-main-wide { width: min(100%, 1480px); }
-.z-split { display: grid; gap: 28px; min-width: 0; }
-@media (min-width: 1200px) {
-  .z-split { grid-template-columns: minmax(0, 1fr) minmax(420px, 540px); align-items: start; }
-  .z-split > #record { grid-column: 1; grid-row: 1; }
-  .z-split > #findings { grid-column: 1; grid-row: 2; }
-  .z-split > #next-steps { grid-column: 1; grid-row: 3; }
-  .z-split > #differential { grid-column: 2; grid-row: 1 / span 3; position: sticky; top: 58px;
-    max-height: calc(100vh - 66px); overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: #a8bbbf transparent; padding-right: 2px; }
+@media (min-width: 1024px) {
+  .z-workspace { grid-template-columns: minmax(0, 1fr) min(35vw, 540px); align-items: start; column-gap: 28px; }
+  .z-workspace > :not(#differential) { grid-column: 1; }
+  .z-workspace > #differential {
+    --z-differential-top: 58px;
+    /* Span the six main sections, from Record through Case answer. */
+    grid-column: 2; grid-row: 1 / span 6; position: sticky; top: var(--z-differential-top);
+    max-height: calc(100dvh - var(--z-differential-top) - var(--z-main-bottom-space));
+    overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: #a8bbbf transparent; padding-right: 2px;
+  }
+  .z-workspace .z-finding-list > li { grid-template-columns: minmax(0, 1fr) minmax(105px, 125px) minmax(100px, 150px) auto; }
 }
 @media (max-width: 700px) {
   .z-top-inner, .z-main, .z-login { padding-inline: 16px; }

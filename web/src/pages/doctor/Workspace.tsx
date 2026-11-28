@@ -38,7 +38,7 @@ function Chart({ patient }: { patient: PatientRecord }) {
 }
 
 const sections = [
-  ['record', 'Record'], ['findings', 'Evidence'], ['differential', 'Differential'], ['next-steps', 'Tests'], ['sources', 'Sources'], ['paperwork', 'Draft PDF'],
+  ['record', 'Record'], ['findings', 'Evidence'], ['next-steps', 'Tests'], ['sources', 'Sources'], ['paperwork', 'Draft PDF'],
 ];
 
 const clock = (ms: number) => {
@@ -102,12 +102,10 @@ export function CaseWorkspace({ patient, demographics }: { patient: PatientRecor
       }}>{name}</a>)}
     </nav><Stopwatch startedAt={startedAt} finishedAt={finishedAt} /></div>
     <div className="z-workspace">
-      <div className="z-split">
       <Chart patient={patient} />
       <Findings findings={findings} onChange={updateFindings} />
       <Differential findings={findings} context={context} selected={disease} onSelect={selectDisease} />
       <NextSteps findings={findings} context={context} />
-      </div>
       <section id="sources" className="z-section" aria-labelledby="sources-title">
         <div className="z-section-head"><h2 id="sources-title">Sources</h2></div>
         <div className="z-panel">

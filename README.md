@@ -13,7 +13,52 @@ Zebras is a hackaTUM 2026 research prototype with two workspaces:
 
 > **Not a medical device. Synthetic data only.** Do not enter real patient information. Zebras is not validated for diagnosis, treatment, test ordering, prescribing or insurer submission.
 
-![Architecture](docs/architecture/architecture.png)
+## Setup and run
+
+You need **Node.js 26**, npm, Bash, and `curl`. The first run needs internet access to install dependencies and download the demo data. **Doctor mode does not need an API key.**
+
+**Terminal 1 — install, prepare demo data, and start the API.** From the repository root, paste:
+
+```bash
+npm ci && bash scripts/fetch-demo-data.sh && npm run dev:server
+```
+
+**Terminal 2 — start the website.** Once the API is listening, open another terminal in the same folder and paste:
+
+```bash
+npm run dev:web
+```
+
+Open the **Local** URL printed in Terminal 2 (usually [http://127.0.0.1:5173](http://127.0.0.1:5173)). Click **Doctor**, then **Sign in**, and open **Martin Falk** to try the differential. Press **Ctrl+C** in each terminal to stop the app.
+
+**Next time:** Run `npm run dev:server` in Terminal 1 and `npm run dev:web` in Terminal 2. If the first download failed, rerun the first command; it reuses completed downloads.
+
+### Optional: enable trainee interviews
+
+Trainee interviews and the doctor's optional AI text extraction require an [OpenAI API key](https://platform.openai.com/api-keys). Stop the app, then run:
+
+```bash
+test -e .env || cp .env.example .env
+```
+
+Open `.env`, set `OPENAI_API_KEY`, then start the API and website as above. Click **Trainee**, then **Sign in**. Keep `.env` private: never commit it or put keys in `VITE_` variables.
+
+The sign-in buttons fill in these shared demo credentials:
+
+| Workspace | Username | Password |
+|---|---|---|
+| Doctor | `dr.weber` | `zebra-doctor` |
+| Trainee | `student.lee` | `zebra-trainee` |
+
+<details>
+<summary>Advanced setup and data commands</summary>
+
+- Keep `PORT=8787` unless you also change the Vite proxy.
+- `NCBI_API_KEY` is optional for PubMed requests. Get it in [NCBI account settings](https://www.ncbi.nlm.nih.gov/account/settings/) under **API Key Management**. Speech uses OpenAI; no ElevenLabs or Realtime setting is needed.
+- After replacing raw files, run `npm run sync:knowledge` to rebuild `data/derived/knowledge/kb.json`.
+- For the ranking evaluator only, download the published-case archive with `bash scripts/fetch-demo-data.sh --published-cases`.
+
+</details>
 
 ## Contents
 
@@ -49,6 +94,8 @@ Zebras is a hackaTUM 2026 research prototype with two workspaces:
 ![User flows](docs/architecture/user-flows.png)
 
 ## Architecture
+
+![Architecture](docs/architecture/architecture.png)
 
 There is one Fastify API bound to `127.0.0.1:8787`, and a React/Vite app on `127.0.0.1:5173` that proxies `/api` and `/fhir` to it. Roles are enforced on the server for every route. The knowledge base, ranking, test suggestions, criteria and autocomplete run locally on a derived `kb.json`. Only these leave the host: the virtual patient (OpenAI), optional free-text extraction (OpenAI), and source review (an allowlist of public HTTPS hosts).
 
@@ -86,43 +133,6 @@ More detail:
 | Wikimedia Commons, Europe PMC OA | Figures, with per-item licence and attribution | Per item (CC0/PD/CC BY…) |
 
 **Synthetic:** all doctor charts, insurers and member IDs, all trainee patients, the demo users, and the paperwork templates. Details and caveats: [data-and-licences.md](docs/architecture/data-and-licences.md).
-
-## Setup and run
-
-Requirements: **Node 26** (tested with 26.13), npm, `curl`, and internet access for the first data download and for live sources.
-
-From the cloned repository:
-
-```sh
-npm ci
-bash scripts/fetch-demo-data.sh        # downloads HPO + Orphadata to data/raw, then runs sync:knowledge
-```
-
-The script keeps files that already exist. To rebuild `data/derived/knowledge/kb.json` after replacing raw files, run `npm run sync:knowledge`. The published-case archive is only for the ranking evaluator: `bash scripts/fetch-demo-data.sh --published-cases`.
-
-**Doctor mode runs without keys.** To enable trainee interviews or optional AI extraction, copy the blank template and edit the copy:
-
-```sh
-test -e .env || cp .env.example .env
-```
-
-| Setting | Where to get a key |
-|---|---|
-| `OPENAI_API_KEY` | [OpenAI API keys](https://platform.openai.com/api-keys) — needed for trainee interviews and optional AI extraction. |
-| `NCBI_API_KEY` | [NCBI account settings](https://www.ncbi.nlm.nih.gov/account/settings/) → **API Key Management** — optional for PubMed requests. |
-
-Zebras uses OpenAI for speech, not [ElevenLabs](https://elevenlabs.io/docs/api-reference/authentication); no ElevenLabs or Realtime setting is needed. Keep `PORT=8787` for the default Vite proxy. Never commit `.env` or expose keys in `VITE_` variables.
-
-Run `npm run dev:server` in one terminal and `npm run dev:web` in another, both from the repository folder.
-
-Open `http://127.0.0.1:5173` and sign in. The sign-in page has buttons that fill these in:
-
-| Workspace | Username | Password |
-|---|---|---|
-| Doctor | `dr.weber` | `zebra-doctor` |
-| Trainee | `student.lee` | `zebra-trainee` |
-
-These shared demo credentials show role separation. They are not production authentication.
 
 ## Verification
 
